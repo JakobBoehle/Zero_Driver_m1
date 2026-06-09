@@ -2842,12 +2842,6 @@
 		(uuid "4127a821-53f8-4447-8c3f-8b4343f18b34")
 	)
 	(junction
-		(at 203.2 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "452b520b-05df-4cd8-b279-4f9d6887dee4")
-	)
-	(junction
 		(at 88.9 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2924,6 +2918,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8fbf00e9-1ec0-4278-abb1-a0160ad6c35f")
+	)
+	(junction
+		(at 203.2 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "93405880-9e82-4746-80e9-b2d395e96423")
 	)
 	(junction
 		(at 34.29 55.88)
