@@ -902,14 +902,14 @@
 		)
 		(uuid "3010b19b-c99d-4b77-bf14-7f71b9f36a3e")
 	)
-	(text_box "??"
+	(text_box "LDO"
 		(exclude_from_sim no)
 		(at 31.75 84.963 0)
 		(size 24.13 7.62)
 		(margins 1.7145 1.7145 1.7145 1.7145)
 		(stroke
 			(width 0)
-			(type default)
+			(type solid)
 			(color 0 0 0 1)
 		)
 		(fill
@@ -1209,14 +1209,14 @@
 		)
 		(uuid "69d7b4c2-c118-4b95-bd3b-473104ff316a")
 	)
-	(text_box "+V??"
+	(text_box "+5V"
 		(exclude_from_sim no)
 		(at 15.24 69.723 0)
 		(size 16.51 7.62)
 		(margins 1.7145 1.7145 1.7145 1.7145)
 		(stroke
 			(width 0)
-			(type default)
+			(type solid)
 			(color 0 0 0 1)
 		)
 		(fill
@@ -1406,14 +1406,14 @@
 		)
 		(uuid "9334e207-a5ef-405d-9255-7532e4d805ec")
 	)
-	(text_box "??"
+	(text_box "Buck"
 		(exclude_from_sim no)
 		(at 31.75 69.723 0)
 		(size 24.13 7.62)
 		(margins 1.7145 1.7145 1.7145 1.7145)
 		(stroke
 			(width 0)
-			(type default)
+			(type solid)
 			(color 0 0 0 1)
 		)
 		(fill
@@ -1450,14 +1450,14 @@
 		)
 		(uuid "9dba9cf1-c429-45db-bb2a-868858aa5986")
 	)
-	(text_box "??"
+	(text_box "Bus"
 		(exclude_from_sim no)
 		(at 31.75 54.483 0)
 		(size 24.13 7.62)
 		(margins 1.7145 1.7145 1.7145 1.7145)
 		(stroke
 			(width 0)
-			(type default)
+			(type solid)
 			(color 0 0 0 1)
 		)
 		(fill
@@ -1473,14 +1473,14 @@
 		)
 		(uuid "a5a86ae4-3ea7-4429-8374-6853dbf3865c")
 	)
-	(text_box "? - ? ± ??%"
+	(text_box "5V ± 1%"
 		(exclude_from_sim no)
 		(at 55.88 69.723 0)
 		(size 20.32 7.62)
 		(margins 1.7145 1.7145 1.7145 1.7145)
 		(stroke
 			(width 0)
-			(type default)
+			(type solid)
 			(color 0 0 0 1)
 		)
 		(fill
@@ -1542,14 +1542,14 @@
 		)
 		(uuid "b149cc82-24c2-4523-8290-e7d9f9f6c81a")
 	)
-	(text_box "+V??"
+	(text_box "VBUS"
 		(exclude_from_sim no)
 		(at 15.24 54.483 0)
 		(size 16.51 7.62)
 		(margins 1.7145 1.7145 1.7145 1.7145)
 		(stroke
 			(width 0)
-			(type default)
+			(type solid)
 			(color 0 0 0 1)
 		)
 		(fill
@@ -1759,14 +1759,14 @@
 		)
 		(uuid "f741b4d6-7a0b-439e-b8a6-601ff596837c")
 	)
-	(text_box "? - ? ± ??%"
+	(text_box "24V ± 0.5%"
 		(exclude_from_sim no)
 		(at 55.88 54.483 0)
 		(size 20.32 7.62)
 		(margins 1.7145 1.7145 1.7145 1.7145)
 		(stroke
 			(width 0)
-			(type default)
+			(type solid)
 			(color 0 0 0 1)
 		)
 		(fill

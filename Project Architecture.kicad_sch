@@ -35,20 +35,42 @@
 		(uuid "f4789478-c68e-4cee-9edd-5d11b744f94d")
 	)
 	(junction
-		(at 180.34 107.95)
+		(at 180.34 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f562e726-14d4-45e9-b021-00659d93f4f7")
+		(uuid "0f87124f-8602-4b90-8f27-6f31ce0fb435")
 	)
-	(bus
+	(junction
+		(at 198.12 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "23b5fc2d-fb79-470a-9997-5defb1ad99ab")
+	)
+	(junction
+		(at 209.55 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e341c4fb-fc7b-4609-848d-807b8c55c4f3")
+	)
+	(wire
 		(pts
-			(xy 203.2 85.09) (xy 215.9 85.09)
+			(xy 203.2 83.82) (xy 215.9 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "01480460-4245-4bd7-a120-69393940f96e")
+		(uuid "1560f6f2-c60b-4037-8bc5-a5d58c46c363")
+	)
+	(bus
+		(pts
+			(xy 198.12 106.68) (xy 209.55 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29482521-696a-46d6-a0bd-0df481083ae2")
 	)
 	(bus
 		(pts
@@ -62,7 +84,7 @@
 	)
 	(bus
 		(pts
-			(xy 203.2 92.71) (xy 215.9 92.71)
+			(xy 203.2 91.44) (xy 209.55 91.44)
 		)
 		(stroke
 			(width 0)
@@ -72,27 +94,17 @@
 	)
 	(bus
 		(pts
-			(xy 146.05 107.95) (xy 180.34 107.95)
+			(xy 146.05 109.22) (xy 180.34 109.22)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4bf9f463-9876-455b-bb03-26cd47440d56")
+		(uuid "452b452b-014b-4281-9593-7024a483d317")
 	)
 	(bus
 		(pts
-			(xy 203.2 88.9) (xy 215.9 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d533189-cb1b-4b2e-baf4-47c5fa178c63")
-	)
-	(bus
-		(pts
-			(xy 180.34 100.33) (xy 180.34 107.95)
+			(xy 180.34 100.33) (xy 180.34 109.22)
 		)
 		(stroke
 			(width 0)
@@ -112,23 +124,63 @@
 	)
 	(bus
 		(pts
-			(xy 180.34 107.95) (xy 180.34 115.57)
+			(xy 209.55 106.68) (xy 209.55 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9b1bf406-5f66-48c0-a5c3-d3ab53e038b7")
+		(uuid "99a9d751-814b-435d-b95d-7e5fa6d121c5")
 	)
 	(bus
 		(pts
-			(xy 203.2 96.52) (xy 215.9 96.52)
+			(xy 203.2 95.25) (xy 215.9 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "9d2165a3-7af6-43d8-8241-713c5c384dfb")
+	)
+	(wire
+		(pts
+			(xy 203.2 87.63) (xy 215.9 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af184d5b-0caf-42e6-87bd-83b3529d69e3")
+	)
+	(bus
+		(pts
+			(xy 209.55 91.44) (xy 215.9 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b293731d-87b8-4b5d-afdc-edd58666c384")
+	)
+	(bus
+		(pts
+			(xy 146.05 106.68) (xy 198.12 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c19998d1-27e7-4934-a110-a54e078d2990")
+	)
+	(bus
+		(pts
+			(xy 180.34 109.22) (xy 180.34 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca399994-5609-4fb5-b128-8f52b77fea7e")
 	)
 	(bus
 		(pts
@@ -142,7 +194,17 @@
 	)
 	(bus
 		(pts
-			(xy 203.2 81.28) (xy 215.9 81.28)
+			(xy 198.12 115.57) (xy 198.12 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e68c9811-05f9-440c-a10a-f56a1d07d1e7")
+	)
+	(bus
+		(pts
+			(xy 203.2 80.01) (xy 215.9 80.01)
 		)
 		(stroke
 			(width 0)
@@ -238,9 +300,9 @@
 				(justify left top)
 			)
 		)
-		(pin "PWM" bidirectional
-			(at 215.9 96.52 180)
-			(uuid "d2cad070-ff7a-44f2-aaba-f42a11f93cc7")
+		(pin "PWM{pwmsignals}" bidirectional
+			(at 215.9 95.25 180)
+			(uuid "559e1534-2b24-4916-8548-3373d14b260b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -248,9 +310,9 @@
 				(justify left)
 			)
 		)
-		(pin "DRV_EN" input
-			(at 215.9 85.09 180)
-			(uuid "8b515f26-4ea1-48df-8cc4-a3b2a263a041")
+		(pin "SPI{spisignals}" bidirectional
+			(at 215.9 91.44 180)
+			(uuid "9793029e-556a-42b0-bc95-2f4fd86eea7c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -258,9 +320,19 @@
 				(justify left)
 			)
 		)
-		(pin "DRV_FLT" output
-			(at 215.9 88.9 180)
-			(uuid "385a3a33-60d9-4ee9-9ac5-9acbf6794881")
+		(pin "PHASE{motorphase}" bidirectional
+			(at 261.62 80.01 0)
+			(uuid "81cbb094-bbaa-479d-8dbe-434b213bc315")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ENABLE" input
+			(at 215.9 83.82 180)
+			(uuid "959f71a8-b79f-4d28-ad1c-46f406f9c837")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -268,9 +340,19 @@
 				(justify left)
 			)
 		)
-		(pin "SPI" bidirectional
-			(at 215.9 92.71 180)
-			(uuid "6418090c-2c4c-4abd-ae31-c7492f8bc2b6")
+		(pin "CAL" output
+			(at 261.62 86.36 0)
+			(uuid "56275984-96f5-497b-8cca-9a7d957d2e2a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "nFAULT" output
+			(at 215.9 87.63 180)
+			(uuid "398b7bfb-4bfd-4e9e-9267-0132396415c7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -278,9 +360,9 @@
 				(justify left)
 			)
 		)
-		(pin "CURRENT_SENSE" output
-			(at 215.9 81.28 180)
-			(uuid "9a99a187-b06c-4979-a58f-6a0b2119731f")
+		(pin "ISEN{isense}" output
+			(at 215.9 80.01 180)
+			(uuid "0eefdb55-0e29-44eb-bc19-441496d5266c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -336,38 +418,8 @@
 				(justify left top)
 			)
 		)
-		(pin "I2C" bidirectional
-			(at 180.34 100.33 270)
-			(uuid "d85e4350-ca46-46ca-b520-68a4134698a9")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "CAN" bidirectional
-			(at 157.48 88.9 180)
-			(uuid "36070c22-bd2f-4e76-9d3e-54340a138f03")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "CURRENT_SENSE" input
-			(at 203.2 81.28 0)
-			(uuid "46c0a45c-c9e9-49b7-a47f-c71afc6c2e51")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "DRV_EN" output
-			(at 203.2 85.09 0)
+			(at 203.2 83.82 0)
 			(uuid "828a6ab5-f3da-4979-8dfb-31596c72fa31")
 			(effects
 				(font
@@ -376,38 +428,8 @@
 				(justify right)
 			)
 		)
-		(pin "SPI" bidirectional
-			(at 203.2 92.71 0)
-			(uuid "9c2bd5b0-ed62-438d-ae82-5fa0ee5dbd6e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "PWM" bidirectional
-			(at 203.2 96.52 0)
-			(uuid "ef4ac110-e2a0-4744-ae50-64c0a187fef3")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "AsyncSW" bidirectional
-			(at 157.48 85.09 180)
-			(uuid "da02b39b-09df-49b3-8bbb-3490158588b6")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "DRV_FLT" input
-			(at 203.2 88.9 0)
+			(at 203.2 87.63 0)
 			(uuid "e0a801f6-6dd4-4a73-851c-2abe3b0ef4fe")
 			(effects
 				(font
@@ -416,9 +438,79 @@
 				(justify right)
 			)
 		)
-		(pin "USB" bidirectional
+		(pin "PWM{pwmsignals}" bidirectional
+			(at 203.2 95.25 0)
+			(uuid "480a0ceb-69ed-49f3-9c0e-25020ed36c52")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI{spisignals}" bidirectional
+			(at 203.2 91.44 0)
+			(uuid "f131fd61-0841-4dbb-917f-5c9515b67f23")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB{usbsignals}" bidirectional
 			(at 157.48 92.71 180)
-			(uuid "34e53e47-ad0c-46d4-968c-2c5ddf6acee1")
+			(uuid "8663240e-8cac-457a-9e5b-a406fb3d714b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAN{cansignals}" bidirectional
+			(at 157.48 88.9 180)
+			(uuid "8ff609ae-2aed-4145-a972-fee187d696ee")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PWR{powerfaults}" input
+			(at 203.2 99.06 0)
+			(uuid "86e08233-fe44-4515-9410-4751da26e892")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "POSIF{posinterface}" input
+			(at 180.34 100.33 270)
+			(uuid "9eb72459-b70b-4f8e-af17-733519173605")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ISEN{isense}" input
+			(at 203.2 80.01 0)
+			(uuid "a7cf983e-d759-4fc1-8720-a2289d68e0b9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SWD{progsignals}" bidirectional
+			(at 157.48 85.09 180)
+			(uuid "279ab869-39cf-44a6-b1a5-52c7cdee437d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -474,9 +566,19 @@
 				(justify left top)
 			)
 		)
-		(pin "I2C" bidirectional
+		(pin "POSIF{posinterface}" output
 			(at 180.34 115.57 90)
-			(uuid "20bb4a22-a375-420b-b322-88e662bb2366")
+			(uuid "b83cfdf2-0363-43a2-8369-e2476b9e9309")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI{spisignals}" bidirectional
+			(at 198.12 115.57 90)
+			(uuid "f61e4d64-d4a9-418e-904f-bff4c9b979db")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -493,8 +595,8 @@
 		)
 	)
 	(sheet
-		(at 133.35 77.47)
-		(size 12.7 60.96)
+		(at 124.46 77.47)
+		(size 21.59 60.96)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -508,7 +610,7 @@
 		)
 		(uuid "e4e3bc13-fbb2-4adc-b568-f11c11d949a9")
 		(property "Sheetname" "Connectors"
-			(at 133.35 76.7584 0)
+			(at 124.46 76.7584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -521,7 +623,7 @@
 			)
 		)
 		(property "Sheetfile" "connectors.kicad_sch"
-			(at 131.318 116.84 90)
+			(at 122.428 116.84 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -531,9 +633,9 @@
 				(justify left top)
 			)
 		)
-		(pin "USB" bidirectional
-			(at 146.05 92.71 0)
-			(uuid "6877d9f9-93cc-4c93-a09c-0d370ac49475")
+		(pin "POSIF{posinterface}" output
+			(at 146.05 109.22 0)
+			(uuid "bdf04b95-2be3-45e9-b0b2-271c7e01b042")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -541,9 +643,9 @@
 				(justify right)
 			)
 		)
-		(pin "I2C" bidirectional
-			(at 146.05 107.95 0)
-			(uuid "76a64f6b-c474-46f4-a28f-751e736358a7")
+		(pin "SPI{spisignals}" bidirectional
+			(at 146.05 106.68 0)
+			(uuid "b377c301-a462-4e6b-ac02-e841d8999dd9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -551,19 +653,29 @@
 				(justify right)
 			)
 		)
-		(pin "CAN" bidirectional
-			(at 146.05 88.9 0)
-			(uuid "242066ad-4a0e-4905-8db0-a2c2bc99146e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "AsyncSW" bidirectional
+		(pin "PROG{progsignals}" bidirectional
 			(at 146.05 85.09 0)
-			(uuid "7fd4089c-f9a1-4bda-88d2-9fcd5dc7cb53")
+			(uuid "77fc6167-b5f0-4d85-9451-e4b7a276ce2e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB{usbsignals}" input
+			(at 146.05 92.71 0)
+			(uuid "8c7c82dd-14b9-451d-9d76-e9e2360119fd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAN{cansignals}" bidirectional
+			(at 146.05 88.9 0)
+			(uuid "a000610e-b029-485d-ada1-ed2a17dc24c8")
 			(effects
 				(font
 					(size 1.27 1.27)
