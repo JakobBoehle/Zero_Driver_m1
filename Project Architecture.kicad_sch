@@ -41,16 +41,16 @@
 		(uuid "0f87124f-8602-4b90-8f27-6f31ce0fb435")
 	)
 	(junction
+		(at 213.36 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9f61fab2-903b-480e-a0a3-933ce226a3f1")
+	)
+	(junction
 		(at 198.12 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "23b5fc2d-fb79-470a-9997-5defb1ad99ab")
-	)
-	(junction
-		(at 209.55 91.44)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e341c4fb-fc7b-4609-848d-807b8c55c4f3")
+		(uuid "e2d488aa-ac6f-4fd9-8749-e68a8ee36118")
 	)
 	(wire
 		(pts
@@ -64,7 +64,7 @@
 	)
 	(bus
 		(pts
-			(xy 198.12 106.68) (xy 209.55 106.68)
+			(xy 198.12 106.68) (xy 213.36 106.68)
 		)
 		(stroke
 			(width 0)
@@ -84,7 +84,7 @@
 	)
 	(bus
 		(pts
-			(xy 203.2 91.44) (xy 209.55 91.44)
+			(xy 203.2 91.44) (xy 213.36 91.44)
 		)
 		(stroke
 			(width 0)
@@ -124,7 +124,7 @@
 	)
 	(bus
 		(pts
-			(xy 209.55 106.68) (xy 209.55 91.44)
+			(xy 213.36 106.68) (xy 213.36 91.44)
 		)
 		(stroke
 			(width 0)
@@ -142,6 +142,26 @@
 		)
 		(uuid "9d2165a3-7af6-43d8-8241-713c5c384dfb")
 	)
+	(bus
+		(pts
+			(xy 203.2 99.06) (xy 208.28 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a203a0dc-6696-4462-bf5b-e6301449b34b")
+	)
+	(bus
+		(pts
+			(xy 210.82 99.06) (xy 210.82 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab4cb0f8-ed60-4671-bda4-91c787e075ab")
+	)
 	(wire
 		(pts
 			(xy 203.2 87.63) (xy 215.9 87.63)
@@ -154,13 +174,13 @@
 	)
 	(bus
 		(pts
-			(xy 209.55 91.44) (xy 215.9 91.44)
+			(xy 210.82 104.14) (xy 146.05 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b293731d-87b8-4b5d-afdc-edd58666c384")
+		(uuid "c1867432-e501-4a61-95b0-ebd85a5f077d")
 	)
 	(bus
 		(pts
@@ -181,6 +201,36 @@
 			(type default)
 		)
 		(uuid "ca399994-5609-4fb5-b128-8f52b77fea7e")
+	)
+	(bus
+		(pts
+			(xy 208.28 99.06) (xy 208.28 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf2344a2-837c-456f-a998-d41b3579aea4")
+	)
+	(bus
+		(pts
+			(xy 213.36 91.44) (xy 215.9 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "deeba2a9-4961-4f45-aaa9-e255e2237217")
+	)
+	(bus
+		(pts
+			(xy 215.9 99.06) (xy 210.82 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e13ebd4d-5c78-4138-a18b-611fb6230bfe")
 	)
 	(bus
 		(pts
@@ -211,6 +261,16 @@
 			(type default)
 		)
 		(uuid "e7b62481-f9a2-418b-95d3-f12ba03a81d8")
+	)
+	(bus
+		(pts
+			(xy 208.28 119.38) (xy 215.9 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe0af4f1-a31e-47e7-b885-74a1a534be86")
 	)
 	(sheet
 		(at 215.9 115.57)
@@ -252,6 +312,16 @@
 				(justify left top)
 			)
 		)
+		(pin "PWR{powerfaults}" output
+			(at 215.9 119.38 180)
+			(uuid "b6d8f846-4d20-48fc-807f-b3d838a59c70")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "ZeroDrive_m1"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
@@ -262,7 +332,7 @@
 	)
 	(sheet
 		(at 215.9 77.47)
-		(size 45.72 22.86)
+		(size 45.72 24.13)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -290,7 +360,7 @@
 			)
 		)
 		(property "Sheetfile" "driver.kicad_sch"
-			(at 215.9 100.9146 0)
+			(at 215.9 102.1846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -321,13 +391,13 @@
 			)
 		)
 		(pin "PHASE{motorphase}" bidirectional
-			(at 261.62 80.01 0)
+			(at 215.9 99.06 180)
 			(uuid "81cbb094-bbaa-479d-8dbe-434b213bc315")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(pin "ENABLE" input
@@ -340,16 +410,6 @@
 				(justify left)
 			)
 		)
-		(pin "CAL" output
-			(at 261.62 86.36 0)
-			(uuid "56275984-96f5-497b-8cca-9a7d957d2e2a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "nFAULT" output
 			(at 215.9 87.63 180)
 			(uuid "398b7bfb-4bfd-4e9e-9267-0132396415c7")
@@ -360,9 +420,9 @@
 				(justify left)
 			)
 		)
-		(pin "ISEN{isense}" output
+		(pin "SENSE{sense}" output
 			(at 215.9 80.01 180)
-			(uuid "0eefdb55-0e29-44eb-bc19-441496d5266c")
+			(uuid "5e8a3252-5148-4112-9221-3837bc570f3b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -498,16 +558,6 @@
 				(justify left)
 			)
 		)
-		(pin "ISEN{isense}" input
-			(at 203.2 80.01 0)
-			(uuid "a7cf983e-d759-4fc1-8720-a2289d68e0b9")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "SWD{progsignals}" bidirectional
 			(at 157.48 85.09 180)
 			(uuid "279ab869-39cf-44a6-b1a5-52c7cdee437d")
@@ -516,6 +566,16 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "SENSE{sense}" input
+			(at 203.2 80.01 0)
+			(uuid "a0abd997-9e8e-4180-b650-b422fad27251")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -676,6 +736,16 @@
 		(pin "CAN{cansignals}" bidirectional
 			(at 146.05 88.9 0)
 			(uuid "a000610e-b029-485d-ada1-ed2a17dc24c8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PHASE{motorphase}" bidirectional
+			(at 146.05 104.14 0)
+			(uuid "d47c1639-5cc6-4081-ab88-2397c5d232c2")
 			(effects
 				(font
 					(size 1.27 1.27)
